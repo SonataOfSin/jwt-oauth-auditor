@@ -1,0 +1,18 @@
+{
+  "authorization_request": {
+    "client_id": "linux-desktop-cli",
+    "response_type": "code",
+    "redirect_uri": "https://portal.example.edu/oauth/callback",
+    "state": "x9Kp2mQ7vR4wL8nZ1cF6bH3j",
+    "code_challenge": "E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM",
+    "code_challenge_method": "S256"
+  },
+  "authorization_callback": {
+    "state": "x9Kp2mQ7vR4wL8nZ1cF6bH3j"
+  },
+  "token_request": {
+    "client_id": "linux-desktop-cli",
+    "redirect_uri": "https://portal.example.edu/oauth/callback",
+    "code_verifier": "dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk"
+  }
+}

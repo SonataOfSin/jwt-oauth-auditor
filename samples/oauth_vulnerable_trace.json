@@ -1,0 +1,17 @@
+{
+  "authorization_request": {
+    "client_id": "student-portal-spa",
+    "response_type": "code token",
+    "redirect_uri": "http://portal.example.edu/auth/../redirect",
+    "state": "12345",
+    "code_challenge": "not-hashed-verifier",
+    "code_challenge_method": "plain"
+  },
+  "authorization_callback": {
+    "state": "99999"
+  },
+  "token_request": {
+    "client_id": "student-portal-spa",
+    "redirect_uri": "http://attacker.example.org/collect"
+  }
+}
