@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwt-oauth-auditor"
+version = "0.1.0"
+description = "Offline JWT and OAuth 2.0 security auditor for algorithm confusion, claim validation gaps, and PKCE flow checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nika Chigladze"}]
+
+[project.scripts]
+jwt-auditor = "jwt_auditor.cli:main"
